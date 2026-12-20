@@ -8,7 +8,7 @@
   <img src="https://img.shields.io/badge/LOCATION-VN-red?style=flat-square" />
 </p>
 
-<h3 align="center">QA Automation Engineer · Backend Developer</h3>
+<h3 align="center">Student QA Automation Engineer · Backend Developer</h3>
 
 <p align="center"><code>Just Test It. Just Code It.</code></p>
 
@@ -18,7 +18,7 @@
 
 <h3 align="center">🚀 About Me</h3>
 
-**Bao**, a software engineering student focused on **test automation** and **backend development**.
+**Bao**, a software engineering student focused on **test automation** and **Development**.
 
 - 🧪 Building automated test suites with **Java, Selenium, TestNG** and **REST Assured**
 - ⚙️ Developing backend systems with **C#, ASP.NET Core** and **REST APIs**
