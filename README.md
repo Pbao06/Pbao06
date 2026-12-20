@@ -1,41 +1,66 @@
 <h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=00FF66&center=true&vCenter=true&width=430&height=50&lines=SYSTEM_ROOT+%3A%3A+PHAN+GIA+BAO;ACCESS_GRANTED..." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=00FF66&center=true&vCenter=true&width=600&height=50&lines=Hi+%F0%9F%91%8B%2C+I'm+Phan+Gia+Bao;QA+Automation+%26+Backend+Developer" alt="Typing SVG" />
 </h1>
 
 <p align="center">
   <img src="https://visitor-badge.laobi.icu/badge?page_id=Pbao06.Pbao06&color=00ff66&style=flat-square" alt="Views" />
   <img src="https://img.shields.io/badge/STATUS-ONLINE-00ff66?style=flat-square&logo=hackthebox&logoColor=black" />
-  <img src="https://img.shields.io/badge/LOCATION-VN-red?style=flat-square&logo=vietnam&logoColor=white" />
+  <img src="https://img.shields.io/badge/LOCATION-VN-red?style=flat-square" />
 </p>
 
-<br>
+<h3 align="center">QA Automation Engineer · Backend Developer</h3>
 
-<h3 align="center">⚡ CORE_TECHNOLOGIES ⚡</h3>
+<p align="center"><code>Just Test It. Just Code It.</code></p>
+
+<p align="center"><i>Building reliable software through clean code, automated testing and scalable APIs.</i></p>
+
+---
+
+<h3 align="center">🚀 About Me</h3>
+
+**Bao**, a software engineering student focused on **test automation** and **backend development**.
+
+- 🧪 Building automated test suites with **Java, Selenium, TestNG** and **REST Assured**
+- ⚙️ Developing backend systems with **C#, ASP.NET Core** and **REST APIs**
+- 🔐 Experienced with **JWT authentication** and **MySQL**
+- 📦 Managing builds and dependencies with **Maven**
+- 🎯 Goal: write clean code, ship reliable software, and grow into a strong QA Automation / Software Engineer
+
+---
+
+<h3 align="center">🤝 Connect</h3>
+
 <p align="center">
-  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" />
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
-  <img src="https://img.shields.io/badge/ASP.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
+  <a href="https://github.com/Pbao06"><img src="https://skillicons.dev/icons?i=github" /></a>
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="https://skillicons.dev/icons?i=linkedin" /></a>
+  <a href="mailto:YOUR_EMAIL@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" /></a>
+</p>
+
+---
+
+<h3 align="center">💻 Tech Stack</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,cs,cpp,dotnet,html,css,js,mysql,maven,selenium,postman,git,github&perline=13" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/TestNG-FF6C37?style=for-the-badge&logo=testng&logoColor=white" />
+  <img src="https://img.shields.io/badge/REST_Assured-109D59?style=for-the-badge&logo=rest&logoColor=white" />
+  <img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white" />
+  <img src="https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white" />
   <img src="https://img.shields.io/badge/REST_API-FF6C37?style=for-the-badge&logo=swagger&logoColor=white" />
-  <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=json-web-tokens&logoColor=white" />
-</p>
-<p align="center">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" />
 </p>
 
-<br>
+---
 
-<h3 align="center">🔥 DEPLOYED_PROJECTS 🔥</h3>
-<p align="center">
-  <img src="https://img.shields.io/badge/BADMINTON_SYSTEM-ASP.NET_Core_%2B_SQL-blue?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
-  <img src="https://img.shields.io/badge/EDU_PLATFORM-Fullstack_Web-purple?style=for-the-badge&logo=vermillionsite&logoColor=white" />
-</p>
-
-<br>
+<h3 align="center">📊 GitHub Stats</h3>
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Pbao06&show_icons=true&theme=vue-dark&hide_border=true&bg_color=0d1117" alt="Stats" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Pbao06&theme=dark&hide_border=true&background=0d1117" alt="Streak" />
 </p>
